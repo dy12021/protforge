@@ -1,0 +1,8 @@
+id: microscopy
+display_name: 显微图像分割
+category: 图像分析
+version: "1.0"
+kind: tool
+timeout_s: 270
+batch: false
+params: []

@@ -1,6 +1,6 @@
 ---
 name: protforge-overview
-description: "Overview of the ProtForge plugin — 26 computational-biology skills (containerized tools, WSL-hosted models, host-side clients), how they are wired to three runtimes, paths, conventions, and prerequisites. Trigger: When the user asks what bio tools are available or how the plugin is organized"
+description: "Overview of the ProtForge plugin — 28 computational-biology, microscopy and reference annotation skills (containerized tools, WSL-hosted models, host-side clients), how they are wired to three runtimes, paths, conventions, and prerequisites. Trigger: When the user asks what bio tools are available or how the plugin is organized"
 ---
 
 
@@ -9,7 +9,7 @@ description: "Overview of the ProtForge plugin — 26 computational-biology skil
 
 # ProtForge — overview
 
-26 skills wrapping computational-biology tools. This file is the router: it owns
+28 skills for computational biology, microscopy and reference annotation. This file is the router: it owns
 the tool map, which of the three runtimes each skill uses, and the shared path
 and output conventions. Each individual skill's `SKILL.md` is the source of truth
 for its own invocation.
@@ -30,6 +30,8 @@ them causes crashes, so never install one runtime's packages into another.
 | Skill | Tool | Runtime | Purpose |
 |-------|------|---------|---------|
 | `protforge-overview` | — | — | this router |
+| `protforge-microscopy` | StarDist / Cellpose | host CPU | outline regions on an existing static 2D image for manual review only |
+| `protforge-antibody-reference` | Antibody reference | host CPU / isolated Docker | read-only annotation of an existing record or English literature passage. Use the installed model list. |
 | `protforge-alphafold-db` | AlphaFold DB | host | precomputed public models by UniProt accession |
 | `protforge-esmfold2` | ESMFold2 | WSL | protein structure prediction (main AF3 replacement) |
 | `protforge-opendde` | OpenDDE | WSL | complex prediction + per-interface scores |

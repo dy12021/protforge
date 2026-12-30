@@ -1,0 +1,8 @@
+id: antibody-reference
+display_name: 抗体资料核对
+category: 抗体标注
+version: "1.0"
+kind: tool
+timeout_s: 180
+batch: false
+params: []
